@@ -54,77 +54,34 @@ export default function About() {
       }} />
 
       <div style={{ maxWidth: "1280px", margin: "0 auto", position: "relative", zIndex: 1 }}>
-        {/* Two-column header */}
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "80px", alignItems: "center", marginBottom: "96px" }} className="about-grid">
-          <div>
-            <div style={{
-              display: "inline-flex", alignItems: "center", gap: "8px",
-              background: "rgba(14,165,233,0.1)", border: "1px solid rgba(14,165,233,0.2)",
-              borderRadius: "100px", padding: "5px 14px", marginBottom: "24px",
-            }}>
-              <span style={{ width: "5px", height: "5px", background: "#0ea5e9", borderRadius: "50%", display: "block" }} />
-              <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "12px", fontWeight: 600, color: "#7dd3fc", letterSpacing: "0.5px" }}>Sobre nós</span>
-            </div>
-
-            <h2 style={{
-              fontFamily: "'Syne', sans-serif", fontWeight: 800,
-              fontSize: "clamp(32px, 4vw, 52px)", lineHeight: "1.1",
-              letterSpacing: "-1.5px", color: "#f1f5f9", marginBottom: "24px",
-            }}>
-              Tecnologia que{" "}
-              <span style={{ background: "linear-gradient(135deg, #38bdf8, #0ea5e9)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-                resolve
-              </span>
-            </h2>
-
-            <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "17px", fontWeight: 400, lineHeight: "1.75", color: "#cbd5e1", marginBottom: "16px" }}>
-              A ADD Solutions é uma empresa brasileira especializada em desenvolvimento de software sob medida e consultoria tecnológica estratégica.
-            </p>
-            <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "17px", fontWeight: 400, lineHeight: "1.75", color: "#cbd5e1" }}>
-              Nosso time combina expertise técnica com visão de negócio para entregar produtos digitais que realmente fazem a diferença — desde sistemas corporativos até plataformas SaaS escaláveis.
-            </p>
-          </div>
-
-          {/* Info card */}
+        {/* Header */}
+        <div style={{ maxWidth: "720px", marginBottom: "80px" }}>
           <div style={{
-            background: "rgba(255,255,255,0.04)",
-            border: "1px solid rgba(255,255,255,0.1)",
-            borderRadius: "20px", padding: "40px", position: "relative", overflow: "hidden",
+            display: "inline-flex", alignItems: "center", gap: "8px",
+            background: "rgba(14,165,233,0.1)", border: "1px solid rgba(14,165,233,0.2)",
+            borderRadius: "100px", padding: "5px 14px", marginBottom: "24px",
           }}>
-            <div aria-hidden="true" style={{
-              position: "absolute", top: 0, right: 0, width: "120px", height: "120px",
-              background: "radial-gradient(circle at top right, rgba(14,165,233,0.18), transparent 70%)",
-            }} />
-            <div style={{ marginBottom: "32px" }}>
-              <div style={{
-                fontFamily: "'Syne', sans-serif", fontSize: "46px", fontWeight: 800,
-                background: "linear-gradient(135deg, #38bdf8, #0ea5e9)",
-                WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text",
-                lineHeight: 1,
-              }}>CNPJ</div>
-              <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "20px", color: "#e2e8f0", letterSpacing: "1px", marginTop: "8px" }}>
-                64.812.756/0001-18
-              </div>
-            </div>
-
-            <div style={{ borderTop: "1px solid rgba(255,255,255,0.1)", paddingTop: "24px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {[
-                { label: "Fundada em", value: "Brasil" },
-                { label: "Foco", value: "B2B SaaS" },
-                { label: "Produto principal", value: "FácilDesk" },
-                { label: "Automação", value: "HubBot" },
-              ].map((item) => (
-                <div key={item.label}>
-                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "11px", color: "#64748b", letterSpacing: "1px", textTransform: "uppercase", marginBottom: "4px" }}>
-                    {item.label}
-                  </div>
-                  <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "15px", fontWeight: 600, color: "#f1f5f9" }}>
-                    {item.value}
-                  </div>
-                </div>
-              ))}
-            </div>
+            <span style={{ width: "5px", height: "5px", background: "#0ea5e9", borderRadius: "50%", display: "block" }} />
+            <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "12px", fontWeight: 600, color: "#7dd3fc", letterSpacing: "0.5px" }}>Sobre nós</span>
           </div>
+
+          <h2 style={{
+            fontFamily: "'Syne', sans-serif", fontWeight: 800,
+            fontSize: "clamp(32px, 4vw, 52px)", lineHeight: "1.1",
+            letterSpacing: "-1.5px", color: "#f1f5f9", marginBottom: "24px",
+          }}>
+            Tecnologia que{" "}
+            <span style={{ background: "linear-gradient(135deg, #38bdf8, #0ea5e9)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
+              resolve
+            </span>
+          </h2>
+
+          <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "17px", fontWeight: 400, lineHeight: "1.75", color: "#cbd5e1", marginBottom: "16px" }}>
+            A ADD Solutions é uma empresa brasileira especializada em desenvolvimento de software sob medida e consultoria tecnológica estratégica.
+          </p>
+          <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "17px", fontWeight: 400, lineHeight: "1.75", color: "#cbd5e1" }}>
+            Nosso time combina expertise técnica com visão de negócio para entregar produtos digitais que realmente fazem a diferença — desde sistemas corporativos até plataformas SaaS escaláveis.
+          </p>
         </div>
 
         {/* Values grid */}
@@ -155,11 +112,6 @@ export default function About() {
         </div>
       </div>
 
-      <style>{`
-        @media (max-width: 768px) {
-          .about-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
-        }
-      `}</style>
     </section>
   );
 }
