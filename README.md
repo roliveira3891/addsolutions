@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ADD Solutions — Site Corporativo
 
-## Getting Started
+> Site institucional da **ADD Solutions**, empresa especializada em desenvolvimento de software e consultoria tecnológica.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ▲ Stack
+
+| Tecnologia | Versão |
+|---|---|
+| Next.js | 16.1.6 |
+| React | 19 |
+| TypeScript | 5 |
+| Tailwind CSS | 4 |
+| Hospedagem | Netlify (static export) |
+
+---
+
+## 📁 Estrutura
+
+```
+app/
+├── components/
+│   ├── Header.tsx       # Navegação fixa com menu mobile
+│   ├── Hero.tsx         # Seção principal com animações
+│   ├── About.tsx        # Sobre a empresa + valores
+│   ├── Services.tsx     # 6 cards de serviços
+│   ├── Products.tsx     # FácilDesk, HubBot e CTA de projeto
+│   ├── CTA.tsx          # Chamada para ação central
+│   ├── Contact.tsx      # Formulário (Netlify Forms)
+│   ├── Footer.tsx       # Rodapé com CNPJ e links
+│   └── Logo.tsx         # Logo SVG inline
+├── termos/
+│   └── page.tsx         # Termos de Uso
+├── privacidade/
+│   └── page.tsx         # Política de Privacidade (LGPD)
+├── globals.css
+├── layout.tsx
+└── page.tsx
+public/
+├── favicon.svg          # Marca geométrica (dois triângulos)
+└── logo.svg
+netlify.toml             # Configuração de deploy
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Como rodar
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Instalar dependências
+npm install
 
-## Learn More
+# Servidor de desenvolvimento
+npm run dev
+# → http://localhost:3000
 
-To learn more about Next.js, take a look at the following resources:
+# Build estático (gera pasta /out)
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Deploy no Netlify
 
-## Deploy on Vercel
+O projeto já está configurado via `netlify.toml`:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```toml
+[build]
+  command = "npm run build"
+  publish = "out"
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Passos:**
+1. Suba o repositório no GitHub
+2. Conecte ao Netlify (Import from Git)
+3. O Netlify detecta o `netlify.toml` automaticamente
+4. Clique em **Deploy** — pronto
+
+---
+
+## 📄 Páginas
+
+| Rota | Descrição |
+|---|---|
+| `/` | Home (single-page com âncoras) |
+| `/termos` | Termos de Uso |
+| `/privacidade` | Política de Privacidade |
+
+**Âncoras da home:**
+
+| `#inicio` | `#sobre` | `#solucoes` | `#produtos` | `#contato` |
+|---|---|---|---|---|
+
+---
+
+## 📬 Formulário de Contato
+
+O formulário usa **Netlify Forms** nativamente. Nenhuma configuração adicional é necessária — o Netlify detecta o atributo `data-netlify="true"` automaticamente no build.
+
+As submissões ficam disponíveis em **Netlify → Site → Forms**.
+
+---
+
+## 🎨 Design
+
+- **Cores:** Navy `#0b1a2e` + Azul `#0ea5e9` + Ciano `#06b6d4`
+- **Fontes:** [Syne](https://fonts.google.com/specimen/Syne) (títulos) + [DM Sans](https://fonts.google.com/specimen/DM+Sans) (corpo)
+- **Tema:** Dark corporativo moderno
+- **Responsivo:** Mobile-first, breakpoint principal em 768px
+
+---
+
+## 🏢 Empresa
+
+**ADD Solutions**
+CNPJ: 64.812.756/0001-18
+
+Produtos:
+- [facildesk.com.br](https://facildesk.com.br)
+- [hubbot.io](https://hubbot.io)
