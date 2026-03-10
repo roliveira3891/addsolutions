@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <!-- A geometric mark - two overlapping triangles forming a diamond/arrow shape -->
+  <g>
+    <!-- Left triangle - solid blue -->
+    <polygon points="0,40 20,8 40,40" fill="#0ea5e9"/>
+    <!-- Right triangle - overlapping, darker -->
+    <polygon points="16,40 36,8 56,40" fill="#0369a1" opacity="0.85"/>
+    <!-- Small accent dot -->
+    <circle cx="28" cy="40" r="3" fill="#38bdf8"/>
+  </g>
+  <!-- ADD text -->
+  <text x="68" y="36" font-family="'Segoe UI', system-ui, sans-serif" font-weight="800" font-size="26" letter-spacing="-1" fill="#0f172a">ADD</text>
+  <!-- Solutions text -->
+  <text x="120" y="36" font-family="'Segoe UI', system-ui, sans-serif" font-weight="400" font-size="22" letter-spacing="1" fill="#0ea5e9">SOLUTIONS</text>
+</svg>
